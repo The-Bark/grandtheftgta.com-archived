@@ -3,6 +3,8 @@ name: Deploy GH Pages
 on:
   push:
     branches: ["main"]
+    paths:
+      - 'grandtheftgta.com/**'
   workflow_dispatch:
 
 permissions:
