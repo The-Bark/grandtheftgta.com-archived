@@ -1099,7 +1099,7 @@ byId('x-share-link').insertAdjacentHTML('beforebegin', prompt('share', 'Pass it 
 
 async function boot() {
   videoWorker = connectVideoWorker().catch(() => null);
-  if (location.protocol === 'file:') {
+  if (true) {
     for (const video of [downloadArt,titleMovie,film]) video.removeAttribute('crossorigin');
   }
   if (document.fonts) {
